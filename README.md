@@ -1,6 +1,6 @@
 # IMPOSTER — Multiplayer Word Game
 
-A zero-backend, dark-mode social deduction word game built with HTML, CSS, and vanilla JavaScript. Supports **online multiplayer rooms** via PeerJS (WebRTC) and **offline Pass & Play** on a single phone.
+A zero-backend, dark-mode social deduction word game built with HTML, CSS, and vanilla JavaScript. Supports **online multiplayer rooms** via PeerJS (WebRTC) and **offline Pass & Play** on a single phone. 
 
 ## Features
 - **Online Rooms & Pass & Play:** Create or join with a 4-letter room code, shareable `?room=CODE` invite link, or play offline on one device with a privacy handoff veil.

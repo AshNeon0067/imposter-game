@@ -18,4 +18,3 @@ A zero-backend, dark-mode social deduction word game built with HTML, CSS, and v
 
 ## License
 MIT
- 
